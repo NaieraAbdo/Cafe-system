@@ -1,0 +1,350 @@
+/* === Body & Font === */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* === Sidebar === */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #4b0082; /* بنفسجي */
+    color: white;
+    padding-top: 20px;
+}
+
+.sidebar h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.sidebar a {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #6f42c1;
+}
+
+/* === Main Content === */
+.main-content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* === Cards === */
+.card {
+    border-radius: 10px;
+    transition: transform 0.2s;
+    margin-top: 20px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* === Card Colors === */
+.bg-primary { background-color: #007bff !important; }
+.bg-warning { background-color: #ffc107 !important; color: #fff; }
+.bg-success { background-color: #28a745 !important; }
+.bg-info    { background-color: #17a2b8 !important; }
+.bg-secondary { background-color: #6c757d !important; }
+
+/* === Headings === */
+h2.mb-4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2.mb-4 i {
+    font-size: 1.5rem;
+    color: #4b0082;
+}
+
+/* === Tables (لو فيه جداول) === */
+.table th, .table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* =======================
+   زر Add جديد
+======================= */
+.btn-add {
+    background:#4b0082; 
+    color:white; 
+    border:none; 
+    padding:8px 15px;
+    border-radius:5px; 
+    font-weight:bold;
+}
+.btn-add:hover { 
+    background:#6f42c1; 
+}
+
+/* =======================
+   كروت المنتجات
+======================= */
+.item-card {
+    background:white; 
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.item-card:hover { 
+    transform:scale(1.02); 
+}
+.item-img {
+    width:100%; 
+    height:200px; 
+    object-fit:cover; 
+    border-radius:10px;
+}
+
+/* شارة الفئة */
+.badge-custom {
+    background:#4b0082;
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+    display:inline-block;
+    margin-bottom:5px;
+}
+
+/* أزرار Edit/Delete */
+.btn-edit, .btn-delete {
+    padding:5px 10px; 
+    border-radius:5px; 
+    font-size:14px; 
+    text-decoration:none;
+}
+.btn-edit { 
+    background:#4b0082; 
+    color:white; 
+}
+.btn-edit:hover { 
+    background:white; 
+    color:#4b0082; 
+    border:1px solid #4b0082; 
+}
+.btn-delete { 
+    background:#dc3545; 
+    color:white; 
+}
+.btn-delete:hover { 
+    background:white; 
+    color:#dc3545; 
+    border:1px solid #dc3545; 
+}
+
+/* =======================
+   Search Card
+======================= */
+.search-card {
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+.search-card form .form-control {
+    margin-right:10px;
+}
+.search-card form .btn-search {
+    display:flex;
+    align-items:center;
+    background:#4b0082;
+    color:white;
+    border:none;
+    border-radius:5px;
+    padding:5px 12px;
+    font-weight:bold;
+}
+.search-card form .btn-search:hover {
+    background:#6f42c1;
+    color:white;
+}
+.search-card form .btn-search i {
+    margin-right:5px; /* الأيقونة قبل كلمة Search */
+}
+
+/* ---------- GENERAL ---------- */
+body {
+    background:#f4f4f4 !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+    width:220px;
+    height:100vh;
+    position:fixed;
+    top:0;
+    left:0;
+    background:#4b0082;
+    color:white;
+    padding-top:20px;
+}
+
+.sidebar a {
+    color:white;
+    padding:12px 20px;
+    display:block;
+    text-decoration:none;
+    font-size:15px;
+}
+
+.sidebar a:hover {
+    background:#6f42c1;
+}
+
+.main-content {
+    margin-left:220px;
+    padding:25px;
+}
+
+/* ---------- ADD BUTTON ---------- */
+.btn-add {
+    background:#4b0082;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:5px;
+    font-weight:bold;
+}
+.btn-add:hover {
+    background:#6f42c1;
+}
+
+/* ---------- SEARCH CARD ---------- */
+.search-card {
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+
+.search-card form .form-control {
+    margin-right:10px;
+}
+
+.search-card .btn-search {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#4b0082;
+    color:white;
+    padding:0px 20px;
+    border-radius:5px;
+    font-weight:bold;
+    border:none;
+}
+
+.search-card .btn-search i {
+    margin-right:5px; /* الأيقونة قبل كلمة Search */
+    font-size:18px;
+}
+
+/* ---------- PRODUCT CARD ---------- */
+.item-card {
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+    height:100%;
+}
+
+.item-card:hover {
+    transform:scale(1.02);
+}
+
+.item-img {
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* ---------- CATEGORY BADGE ---------- */
+.badge-custom {
+    background:#4b0082;
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+    display:inline-block;
+    margin-bottom:5px;
+    font-size:14px;
+}
+
+/* ---------- EDIT / DELETE ---------- */
+.btn-edit, .btn-delete {
+    padding:5px 10px;
+    border-radius:5px;
+    font-size:14px;
+    text-decoration:none;
+}
+
+.btn-edit {
+    background:#4b0082;
+    color:white;
+}
+.btn-edit:hover {
+    background:white;
+    color:#4b0082;
+    border:1px solid #4b0082;
+}
+
+.btn-delete {
+    background:#dc3545;
+    color:white;
+}
+.btn-delete:hover {
+    background:white;
+    color:#dc3545;
+    border:1px solid #dc3545;
+}
+
+.container {
+    margin: 20px auto;
+    max-width: 100%; /* بدل 900px */
+    padding: 0 15px; /* شوية padding من الجوانب */
+}
+
+.card {
+    width: 100%;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+ body{ background:#f4f4f4; font-family:Arial; }
+    .card{ background:#fff; padding:20px; border-radius:8px; }
+    .btn-purple{ background:#4b0082; color:#fff; border:none; }
+    .product-row select, .product-row input{ padding:6px; border-radius:6px; border:1px solid #ccc; }
+
+    .table-header-dashboard {
+    background-color: #4b0082; /* نفس لون داشبوردك */
+    color: #fff; /* نص أبيض */
+}
+
+/* عناوين الجدول */
+.receipt-table thead th {
+    background-color: #4b0082 !important; /* بنفسجي غامق */
+    color: #fff !important;
+}
+
